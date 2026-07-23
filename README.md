@@ -1,8 +1,8 @@
 <div align="center">
 
-# JD Community Publisher
+# 京东金融基金圈自动发帖 Skill
 
-### 京东金融基金圈自动发帖工具 — Playwright CDP 浏览器自动化
+### 可复用的 Playwright CDP 浏览器自动化技能包 — 适配任意 AI Agent 框架
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js >=18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org/)
