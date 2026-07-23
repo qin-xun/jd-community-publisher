@@ -1,0 +1,49 @@
+{
+  "name": "jd-community-publisher",
+  "version": "1.0.0",
+  "description": "Automated posting tool for JD Finance (Jingdong Jinrong) community via Playwright CDP. Auto-generates fund-market posts in authentic community tone and publishes them through browser automation.",
+  "main": "index.js",
+  "bin": {
+    "jd-publish": "index.js"
+  },
+  "scripts": {
+    "publish": "node index.js",
+    "generate": "node index.js --generate --dry-run",
+    "doctor": "node index.js --doctor"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "index.js",
+    "generator.js",
+    "scripts/",
+    "references/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "keywords": [
+    "jd",
+    "jingdong",
+    "jdjr",
+    "finance",
+    "community",
+    "auto-posting",
+    "playwright",
+    "cdp",
+    "browser-automation",
+    "fund",
+    "ai-agent",
+    "skill"
+  ],
+  "license": "MIT",
+  "author": "Qin Xun",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qin-xun/jd-community-publisher.git"
+  },
+  "homepage": "https://github.com/qin-xun/jd-community-publisher#readme"
+}
